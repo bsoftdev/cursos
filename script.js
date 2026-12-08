@@ -163,7 +163,7 @@ django: {
     title: 'Informática na Óptica do Utilizador',
     subtitle: 'Formação Completa — Office + IA aplicada',
     intro: 'Hoje em dia, saber usar o computador bem <strong>é um requisito básico em quase qualquer emprego</strong>. Nesta formação aprendes as ferramentas que aparecem em todos os escritórios de Angola — e ainda dás um passo à frente com IA.',
-    preco: '30.000 KZ',
+    preco: '40.000 KZ',
     duracao: '3 Meses',
     aulas: 'Práticas e presenciais',
     modules: [
