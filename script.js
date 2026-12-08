@@ -145,7 +145,7 @@ django: {
     title: 'Base de Dados',
     subtitle: 'Formação Completa — SQL e gestão de dados',
     intro: 'Dados são o recurso mais valioso de qualquer organização. <strong>Quem sabe gerir bases de dados trabalha em bancos, telecoms, governo e empresas privadas.</strong> Nesta formação aprendes a criar, consultar e proteger bases de dados de forma profissional.',
-    preco: '30.000 KZ',
+    preco: '40.000 KZ',
     duracao: '3 Meses',
     aulas: 'Práticas e presenciais',
     modules: [
